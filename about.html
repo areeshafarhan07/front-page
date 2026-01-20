@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Collections</title>
+    <style>
+ 
+        body {
+            background-color: #ffffff;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            margin: 0;
+            padding: 50px 20px;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            color: maroon;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            color: maroon;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        /* Container for Cards */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Main Card Style */
+        .services-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            border: #777;
+        }
+
+        /* .services-card:hover {
+            transform: translateY(-5px);
+        } */
+
+        /* Top Part of Card (Cream Background) */
+        .card-top {
+            background-color: #fdf7ea;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-top h2 {
+            color: maroon;
+            font-size: 26px;
+            margin: 0;
+        }
+
+        /* Bottom Part of Card (Content) */
+        .card-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .author-name {
+            color: maroon;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        /* Footer Links */
+        .card-footer {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .read-online {
+            color: maroon;
+            text-decoration: none;
+        }
+
+        .divider {
+            color: #ccc;
+            margin: 0 10px;
+        }
+
+        .pdf-link {
+            color: #777;
+            text-decoration: none;
+            font-weight: normal;
+        }
+
+
+
+
+
+
+
+    
+/*     
+ .button-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    margin-top: 50px;      
+} */
+
+button {
+    margin: 25px;
+    padding: 15px 30px;
+    background-color: maroon;
+    color: #ffffff;
+    font-size: medium;
+    font-weight: bold;
+    border: 2px solid maroon; /* Solid ke sath width lazmi hai */
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    transition: 0.5s; /* 1s thoda slow hai, 0.5s behtar lagega */
+    cursor: pointer;
+    text-align: center;
+}
+
+.arrow {
+    font-size: 20px;
+    display: block; /* Arrow ko text ke upar lane ke liye */
+    margin-bottom: 5px;
+}
+
+button:hover {
+    background-color: beige;
+    color: rgb(0, 0, 0);
+    text-decoration: underline; /* Mouse jane par underline */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* Sahi box shadow format */
+}
+ /* .services-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            border: #777;
+        } */
+
+
+
+
+.footer-section {
+    /* Maroon Gradient Background */
+    background: linear-gradient(135deg, #800000 0%, #4d0000 100%);
+    color: #ffffff;
+    /* padding: 60px 0 20px 0; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   height: 100vh;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    gap: 40px; /* Columns ke darmiyan gap ke liye */
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 280px;
+    /* Is se text upar nahi chadhay ga */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Image ko control karne ke liye */
+.footer-logo img {
+    width: 50px; /* Aap isse 40px ya 60px bhi kar sakte hain */
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-logo h2 { 
+    font-size: 22px; 
+    margin: 0; 
+    font-weight: bold;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #e0e0e0;
+    margin-bottom: 15px;
+}
+
+.arabic-text {
+    /* background: #003399; */
+    color: white;
+    padding: 8px 15px;
+    margin: 10px 0 20px 0;
+    font-size: 18px;
+    border-radius: 4px;
+}
+
+.footer-col h3 {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer-col ul { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0;
+}
+
+.footer-col ul li { 
+    margin-bottom: 12px; 
+}
+
+.footer-col ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    background: rgba(255,255,255,0.15);
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 25px;
+    margin-top: 50px;
+    font-size: 13px;
+    color: #999;
+}
+    </style>
+</head>
+<body>
+ <!-- <nav class="header-nav">
+        <a href="index.html">
+            <button>Home</button>
+        </a>
+        <div class="dropdown">
+    <button class="drop-btn">Download Durood ▾</button>
+
+    <div class="dropdown-content">
+        <a href="#">Al-Barakatul-Makiyyah</a>
+        <a href="#">Hizb-ul-Azam</a>
+        <a href="#">Dalail-ul-Khairat</a>
+        <a href="#">40-Durood-Salatosalam</a>
+        <a href="#">100-Durood-Salatosalam</a>
+    </div>
+     <a href="contect.html">
+            <button>Posts</button>
+        </a>
+        <a href="#">
+            <button>Gallery</button>
+        </a>
+    </nav> -->
+
+
+
+    <div class="header-section">
+        <h1>Our Collections</h1>
+        <h4>Explore our library of authentic books and litanies.</h4>
+    </div>
+
+    <div class="cards-container">
+
+        <div class="services-card">
+            <div class="card-top"><h2>Al-Barakatul-Makiyyah</h2></div>
+            <div class="card-content">
+                <div class="author-name">By Molana Musa Ruhani Bazi (رحمه الله)</div>
+                <div class="description">Blessings of Makkah – a compilation respected for authenticity and barakah.</div>
+                <div class="card-footer">
+                    <a href="#" class="read-online">Read Online</a>
+                 
+                </div>
+            </div>
+        </div>
+
+        <div class="services-card">
+            <div class="card-top"><h2>Hizb-ul-Azam</h2></div>
+            <div class="card-content">
+                <div class="author-name">By Imam Mulla Ali Qari (رحمه الله)</div>
+                <div class="description">A structured daily litany from Quran and Sunnah.</div>
+                <div class="card-footer">
+                    <a href="#" class="read-online">Read Online</a>
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="services-card">
+            <div class="card-top"><h2>Dalail-ul-Khairat</h2></div>
+            <div class="card-content">
+                <div class="author-name">By Imam Muhammad bin Sulayman Al-Jazuli (رحمه الله)</div>
+                <div class="description">The most famous book of Salawat worldwide.</div>
+                <div class="card-footer">
+                    <a href="#" class="read-online">Read Online</a>
+                 
+                </div>
+            </div>
+        </div>
+
+        <div class="services-card">
+            <div class="card-top"><h2>40 Durood</h2></div>
+            <div class="card-content">
+                <div class="author-name">By Molana Ashraf Ali Thanvi (رحمه الله)</div>
+                <div class="description">A concise yet powerful collection of Salawat.</div>
+                <div class="card-footer">
+                    <a href="#" class="read-online">Read Online</a>
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="services-card">
+            <div class="card-top"><h2>100 Durood</h2></div>
+            <div class="card-content">
+                <div class="author-name">By Molana Sajjad Nomani (دامت بركاتهم)</div>
+                <div class="description">An expanded collection for daily spiritual practice.</div>
+                <div class="card-footer">
+                    <a href="#" class="read-online">Read Online</a>
+                  
+                    
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <footer>
+        <div class="foot-">
+
+        </div>
+    </footer>
+
+
+    <!-- <div class="button-container">
+    <a href="index.html">
+        <button>
+            <span class="arrow">↑</span> </button>
+    </a>
+</div> -->
+ 
+
+<footer class="footer-section">
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <img src="chat.jpg.png" alt="Logo">
+                <h2>Durood Wa Salam</h2>
+            </div>
+            <p>A digital sanctuary dedicated to preserving and sharing the beautiful collections of Durood Sharif. May these blessed prayers bring peace and spiritual connection.</p>
+            <div class="arabic-text">صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمْ</div>
+            <div class="social-links">
+                <h4>Connect With Us</h4>
+                <p>info@duroodwasalaam.com</p>
+                <div class="social-icons">
+                    <a href="#">f</a>
+                    <a href="#">t</a>
+                    <a href="#">ig</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>COLLECTIONS</h3>
+            <ul>
+                <li><a href="#">Al-Barakatul Makkiya</a></li>
+                <li><a href="#">40 Durood wa Salaam</a></li>
+                <li><a href="#">Dalail-ul-Khairat</a></li>
+                <li><a href="#">100 Durood Shareef</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Durood Wa Salam. Made with for the Ummah.</p>
+    </div>
+</footer>
+</body>
+</html>
